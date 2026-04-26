@@ -55,15 +55,7 @@ export function Layout({ children, title, breadcrumb, actions }: LayoutProps) {
           className="h-16 flex items-center gap-2.5 px-5 border-b"
           style={{ borderColor: 'var(--color-border)' }}
         >
-          <div
-            className="w-8 h-8 rounded-full flex items-center justify-center"
-            style={{
-              background: 'radial-gradient(circle at 30% 30%, #5eead4, #0d9488 70%)',
-              boxShadow: '0 0 18px rgba(45,212,191,0.35)',
-            }}
-          >
-            <span className="font-bold text-[13px]" style={{ color: '#062b27' }}>e</span>
-          </div>
+          <img src="/logo.png" alt="ETUS NFe Logo" className="w-8 h-8 rounded-full" />
           <div className="leading-tight">
             <div className="font-semibold text-[14.5px] tracking-tight">ETUS NFe</div>
             <div className="text-[11px]" style={{ color: 'var(--color-text-dim)' }}>

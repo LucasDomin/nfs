@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { FileText, Shield, Users, Zap } from 'lucide-react';
+import { Shield, Users, Zap } from 'lucide-react';
 import { useAuth } from '@/contexts/AuthContext';
 import { isSupabaseConfigured, signInWithGoogle } from '@/lib/supabase';
 
@@ -52,15 +52,7 @@ export function Login() {
         }}
       >
         <div className="flex items-center gap-3">
-          <div
-            className="w-10 h-10 rounded-full flex items-center justify-center"
-            style={{
-              background: 'radial-gradient(circle at 30% 30%, #5eead4, #0d9488 70%)',
-              boxShadow: '0 0 24px rgba(45,212,191,0.4)',
-            }}
-          >
-            <span className="font-bold text-sm" style={{ color: '#062b27' }}>e</span>
-          </div>
+          <img src="/logo.png" alt="ETUS NFe Logo" className="w-10 h-10 rounded-full" />
           <div>
             <div className="font-semibold tracking-tight">ETUS NFe</div>
             <div className="text-[11px]" style={{ color: 'var(--color-text-dim)' }}>
@@ -122,14 +114,7 @@ export function Login() {
       <div className="w-full lg:w-1/2 flex items-center justify-center p-8">
         <div className="w-full max-w-sm">
           <div className="lg:hidden flex items-center gap-2.5 justify-center mb-8">
-            <div
-              className="w-9 h-9 rounded-full flex items-center justify-center"
-              style={{
-                background: 'radial-gradient(circle at 30% 30%, #5eead4, #0d9488 70%)',
-              }}
-            >
-              <FileText className="w-4 h-4" style={{ color: '#062b27' }} />
-            </div>
+            <img src="/logo.png" alt="ETUS NFe Logo" className="w-9 h-9 rounded-full" />
             <span className="font-semibold">ETUS NFe</span>
           </div>
 
